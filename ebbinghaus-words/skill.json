@@ -1,0 +1,26 @@
+{
+  "name": "ebbinghaus_words",
+  "version": "1.0.0",
+  "description": "艾宾浩斯错词本 - 支持语文、数学、英语，自动生成复习计划",
+  "author": "Your Name",
+  "entry": "main.py",
+  "functions": [
+    {
+      "name": "run",
+      "description": "录入单个错词",
+      "parameters": {
+        "word": {"type": "string", "description": "错词内容"},
+        "subject": {"type": "string", "description": "科目：语文/数学/英语", "default": "英语"}
+      }
+    },
+    {
+      "name": "run_batch",
+      "description": "批量录入错词",
+      "parameters": {
+        "words": {"type": "array", "description": "错词列表"},
+        "subject": {"type": "string", "description": "科目"}
+      }
+    }
+  ],
+  "triggers": ["录入错词", "添加单词", "记录错题", "错词本"]
+}
